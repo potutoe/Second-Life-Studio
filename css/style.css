@@ -224,7 +224,7 @@ button {
 .join:hover {
     transform: scale(1.06);
     background: var(--pink-accessible);
-    color: #fff;
+    color: var(--cream);
 }
 
 .grandma {
@@ -395,7 +395,7 @@ button {
     left: 0;
     right: 0;
     text-align: center;
-    font: 700 max(22px, calc(30 * var(--u))) var(--body);
+    font: 700 clamp(18px, calc(30 * var(--u)), 30px) var(--body);
     letter-spacing: -0.05em;
     color: var(--pink-accessible);
 }
@@ -432,7 +432,7 @@ button {
     border-radius: calc(64 * var(--u));
     overflow: hidden;
     background: var(--pink-accessible);
-    color: #fff;
+    color: var(--cream);
     box-shadow:
         0 12px 18px rgba(0, 0, 0, 0.28),
         0 4px 8px rgba(0, 0, 0, 0.16);
@@ -565,7 +565,7 @@ button {
     height: calc(370 * var(--u));
     border-radius: calc(64 * var(--u));
     background: var(--pink-accessible);
-    color: #fff;
+    color: var(--cream);
 }
 
 .quote h3 {
@@ -689,7 +689,7 @@ button {
     padding: 0 var(--space-4);
     border-radius: calc(28 * var(--u));
     background: #000;
-    color: #fff;
+    color: var(--cream);
     font: 600 max(16px, calc(18 * var(--u))) var(--body);
     letter-spacing: -0.05em;
     transition:
@@ -786,7 +786,7 @@ footer .wrap {
     padding-top: var(--space-2);
     text-align: center;
     white-space: nowrap;
-    font: 800 calc(180 * var(--u))/0.923 var(--head);
+    font: 800 10.8vw/0.923 var(--head);
     letter-spacing: -0.05em;
     color: var(--pink);
 }
@@ -1164,7 +1164,7 @@ footer .wrap {
 
     .fix .sub {
         margin-top: clamp(10px, 2vw, 18px);
-        font-size: clamp(22px, 3.8vw, 30px);
+        font-size: clamp(18px, 3.8vw, 30px);
     }
 
     .viewport {
@@ -1417,7 +1417,6 @@ footer .wrap {
 
     .brand h2 {
         padding-top: 8px;
-        font-size: 12.5vw;
     }
 
     .pile {
@@ -1452,6 +1451,10 @@ footer .wrap {
     .card {
         flex-direction: column;
         height: clamp(400px, 118vw, 480px);
+    }
+
+    .card-link {
+        flex-direction: column;
     }
 
     .card img {

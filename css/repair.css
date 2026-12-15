@@ -178,7 +178,7 @@ button {
 .join:hover {
     transform: scale(1.06);
     background: var(--pink-accessible);
-    color: #fff;
+    color: var(--cream);
 }
 
 /* back to top button */
@@ -193,7 +193,7 @@ button {
     padding: 12px 18px;
     border-radius: 999px;
     background: var(--pink-accessible);
-    color: #fff;
+    color: var(--cream);
     font: 600 16px var(--body);
     letter-spacing: -0.03em;
     opacity: 0;
@@ -449,7 +449,7 @@ footer .wrap {
 .rs-process {
     padding: var(--section-space) var(--space-8);
     background: var(--pink-accessible);
-    color: #fff;
+    color: var(--cream);
 }
 
 .rs-steps {
@@ -496,7 +496,7 @@ footer .wrap {
     padding: var(--space-7) calc(100 * var(--u));
     border-radius: calc(64 * var(--u));
     background: var(--pink-accessible);
-    color: #fff;
+    color: var(--cream);
 }
 
 .rs-voices h3 {
@@ -657,7 +657,7 @@ footer .wrap {
     padding: 0 var(--space-5);
     border-radius: calc(30 * var(--u));
     background: #000;
-    color: #fff;
+    color: var(--cream);
     font: 600 max(16px, calc(22 * var(--u))) var(--body);
     letter-spacing: -0.05em;
     transition: background 0.2s, transform 0.2s;

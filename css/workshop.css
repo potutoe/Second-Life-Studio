@@ -1,5 +1,6 @@
 /* --- BRAND VARIABLES --- */
 :root {
+   --cream: #fdf3e0;
    --ink-black: #14161F;
    --ivory-mist: #FFF4E0;
    --barbie-pink: var(--pink-accessible);
@@ -181,7 +182,7 @@ p {
 /* Session Info Card (Pink) */
 .details-card {
    background-color: var(--pink-accessible);
-   color: white;
+   color: var(--cream);
    padding: 3rem;
    border-radius: 20px;
    height: fit-content;
@@ -195,7 +196,7 @@ p {
 
 
 .card-desc {
-   color: white;
+   color: var(--cream);
    opacity: 0.9;
    font-size: 1rem;
 }

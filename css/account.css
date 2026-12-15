@@ -234,7 +234,7 @@
   padding: 0 18px;
   opacity: 0;
   visibility: hidden;
-  color: #fff;
+  color: var(--cream);
   /*this uses the shared pink color for the button*/
   background: var(--pink-accessible);
   border: 0;
