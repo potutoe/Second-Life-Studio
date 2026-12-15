@@ -1,0 +1,1510 @@
+/*these settings set the page colors fonts and spacing*/
+:root {
+    --cream: #fdf3e0;
+    --pink: #E6338A;
+    --pink-accessible: #CF2A6E;
+    --yellow: #f6d44d;
+    --navy: #0f0f2d;
+    --footer: #fff9ed;
+
+    /*this value scales with the screen width*/
+    --u: calc(min(100vw, 1440px) / 1440);
+    /*these values set common gaps between page elements*/
+    --space-1: calc(8 * var(--u));
+    --space-2: calc(16 * var(--u));
+    --space-3: calc(24 * var(--u));
+    --space-4: calc(32 * var(--u));
+    --space-5: calc(40 * var(--u));
+    --space-7: calc(56 * var(--u));
+    --space-8: calc(64 * var(--u));
+    --space-9: calc(72 * var(--u));
+    --space-12: calc(96 * var(--u));
+    --space-16: calc(128 * var(--u));
+    /*this sets the space around each section*/
+    --section-space: calc(64 * var(--u));
+    /*this font is used for headings*/
+    --head: "Bricolage Grotesque", system-ui, sans-serif;
+    /*this font is used for regular text and buttons*/
+    --body: "DM Sans", system-ui, sans-serif;
+
+    /*these values set the width and gap of carousel cards*/
+    --card-w: calc(798 * var(--u));
+    --card-gap: var(--space-9);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
+
+body {
+    background: var(--cream);
+    color: var(--pink-accessible);
+    font-family: var(--body);
+    letter-spacing: -0.05em;
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+button {
+    font: inherit;
+    color: inherit;
+    background: none;
+    border: 0;
+    cursor: pointer;
+}
+
+:focus-visible {
+    outline: 3px solid var(--navy);
+    outline-offset: 4px;
+}
+
+.wrap {
+    max-width: 1440px;
+    margin: 0 auto;
+    position: relative;
+}
+
+/*this section styles the logo links dropdown and account button*/
+.nav {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 10;
+}
+
+.nav .wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: calc(142 * var(--u));
+    padding: 0 var(--space-8);
+}
+
+.logo {
+    font: 600 calc(29 * var(--u))/0.923 var(--head);
+    letter-spacing: -0.05em;
+    color: var(--pink-accessible);
+}
+
+.nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    font-size: calc(21 * var(--u));
+    font-weight: 600;
+}
+
+.nav ul a {
+    padding-bottom: var(--space-1);
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.2s;
+}
+
+.nav ul a:hover {
+    border-color: var(--pink-accessible);
+}
+
+.nav-dropdown {
+    position: relative;
+}
+
+.nav ul .dropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 11;
+    min-width: calc(220 * var(--u));
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: var(--space-1) 0;
+    background: var(--cream);
+    border-radius: calc(12 * var(--u));
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+    font-size: calc(18 * var(--u));
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(8px);
+    transition:
+        opacity 0.2s,
+        transform 0.2s,
+        visibility 0.2s;
+}
+
+.nav-dropdown:hover .dropdown, .nav-dropdown:focus-within .dropdown {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.nav ul .dropdown a {
+    display: block;
+    padding: calc(12 * var(--u)) calc(20 * var(--u));
+    border: 0;
+}
+
+.nav ul .dropdown a:hover {
+    background: var(--yellow);
+    color: var(--navy);
+}
+
+.nav-toggle {
+    display: none;
+}
+
+/*this hero shows the main message button and picture*/
+.hero {
+    height: calc(1030 * var(--u));
+    overflow: visible;
+    position: relative;
+    z-index: 2;
+}
+
+.hero .wrap {
+    height: 100%;
+}
+
+.hero h1 {
+    position: absolute;
+    left: calc(94 * var(--u));
+    top: calc(268 * var(--u));
+    z-index: 3;
+    font: 800 calc(142 * var(--u))/0.923 var(--head);
+    letter-spacing: -0.05em;
+}
+
+.hero p {
+    position: absolute;
+    left: calc(96 * var(--u));
+    top: calc(586 * var(--u));
+    z-index: 3;
+    width: calc(470 * var(--u));
+    font: 600 calc(44 * var(--u))/0.923 var(--head);
+    letter-spacing: -0.05em;
+}
+
+.join {
+    position: absolute;
+    left: calc(593 * var(--u));
+    top: calc(630 * var(--u));
+    z-index: 3;
+    width: calc(250 * var(--u));
+    height: calc(90 * var(--u));
+    border-radius: calc(45 * var(--u));
+    background: var(--yellow);
+    display: grid;
+    place-items: center;
+    font: 600 calc(38 * var(--u)) var(--body);
+    letter-spacing: -0.05em;
+    transition:
+        transform 0.2s,
+        background 0.2s;
+}
+
+.join:hover {
+    transform: scale(1.06);
+    background: var(--pink-accessible);
+    color: #fff;
+}
+
+.grandma {
+    position: absolute;
+    left: calc(780 * var(--u));
+    top: calc(132 * var(--u));
+    width: calc(655 * var(--u));
+    z-index: 2;
+}
+
+/*this pink band holds three pictures below the hero*/
+.sequin {
+    position: relative;
+    z-index: 3;
+    height: calc(464 * var(--u));
+    margin-top: calc(0px - var(--space-16));
+}
+
+/*this adds a lace picture behind the gallery*/
+.sequin::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("../assets/sequin-section.png") center top/calc(1440 * var(--u)) auto repeat-x;
+}
+
+.gallery {
+    position: absolute;
+    top: calc(208 * var(--u));
+    left: calc(131 * var(--u));
+    right: calc(96 * var(--u));
+    display: flex;
+    justify-content: space-between;
+    z-index: 2;
+}
+
+.gallery img {
+    width: calc(352 * var(--u));
+    height: calc(352 * var(--u));
+    object-fit: cover;
+    border-radius: calc(28 * var(--u));
+    box-shadow:
+        0 20px 36px rgba(0, 0, 0, 0.5),
+        0 5px 12px rgba(0, 0, 0, 0.25);
+    filter: saturate(1.35) contrast(0.88);
+}
+
+/*this makes the tie dye picture a little darker*/
+.gallery img[src$="gallery1-tiedie.jpg"] {
+    filter: saturate(1.35) contrast(0.88) brightness(0.9);
+}
+
+/*this section pairs a photo with text about fixing clothes*/
+.intro {
+    height: calc(954 * var(--u));
+    padding-block: var(--section-space);
+}
+
+.intro .wrap {
+    height: 100%;
+}
+
+.photo {
+    position: absolute;
+    left: calc(90 * var(--u));
+    top: calc(230 * var(--u));
+    width: calc(470 * var(--u));
+    height: calc(520 * var(--u));
+}
+
+.photo::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("../assets/gallery2-embroider.jpg") center/cover;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    filter: contrast(0.88);
+    transform: rotate(3deg) translate(calc(-14 * var(--u)), calc(10 * var(--u)));
+}
+
+.photo img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: rotate(-5deg);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    filter: saturate(1.35) contrast(0.88);
+}
+
+.intro .txt {
+    position: absolute;
+    left: calc(606 * var(--u));
+    top: calc(244 * var(--u));
+    width: calc(740 * var(--u));
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    padding-bottom: var(--section-space);
+    font-size: calc(29 * var(--u));
+    line-height: 1.1;
+    font-weight: 400;
+}
+
+.intro .txt p {
+    margin: 0;
+}
+
+.intro .txt .lead {
+    font-weight: 500;
+}
+
+.intro .txt h2 {
+    font: 600 calc(40 * var(--u))/1.15 var(--body);
+    letter-spacing: -0.05em;
+    margin: 0;
+}
+
+/*this keeps the video inside a frame*/
+.video {
+    padding: 0 var(--space-8) calc(120 * var(--u));
+}
+
+.video-frame {
+    max-width: calc(960 * var(--u));
+    margin: 0 auto;
+    aspect-ratio: 16/9;
+    border-radius: calc(40 * var(--u));
+    overflow: hidden;
+    background: #000;
+    box-shadow:
+        0 12px 18px rgba(0, 0, 0, 0.28),
+        0 4px 8px rgba(0, 0, 0, 0.16);
+}
+
+.video-frame iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/*this section shows yellow cards that slide between repair ideas*/
+.fix {
+    background: var(--yellow);
+    height: calc(958 * var(--u));
+    overflow: hidden;
+}
+
+.fix .wrap {
+    height: 100%;
+}
+
+.fix h2 {
+    position: absolute;
+    top: calc(92 * var(--u));
+    left: 0;
+    right: 0;
+    text-align: center;
+    font: 600 calc(80 * var(--u))/0.923 var(--head);
+    letter-spacing: -0.05em;
+}
+
+.fix .sub {
+    position: absolute;
+    top: calc(192 * var(--u));
+    left: 0;
+    right: 0;
+    text-align: center;
+    font: 700 max(22px, calc(30 * var(--u))) var(--body);
+    letter-spacing: -0.05em;
+    color: var(--pink-accessible);
+}
+
+.viewport {
+    position: absolute;
+    top: calc(279 * var(--u));
+    left: 0;
+    right: 0;
+    height: calc(510 * var(--u));
+    overflow: hidden;
+}
+
+.track {
+    position: absolute;
+    left: calc(50% - var(--card-w) / 2);
+    top: var(--space-4);
+    display: flex;
+    gap: var(--card-gap);
+    /*this value tells the page which carousel card to show*/
+    transform: translateX(calc(var(--i, 1) * -1 * (var(--card-w) + var(--card-gap))));
+    transition: transform 0.5s cubic-bezier(0.3, 0.7, 0.2, 1);
+}
+
+.track.no-transition {
+    transition: none;
+}
+
+.card {
+    flex: none;
+    width: var(--card-w);
+    height: calc(446 * var(--u));
+    display: flex;
+    border-radius: calc(64 * var(--u));
+    overflow: hidden;
+    background: var(--pink-accessible);
+    color: #fff;
+    box-shadow:
+        0 12px 18px rgba(0, 0, 0, 0.28),
+        0 4px 8px rgba(0, 0, 0, 0.16);
+}
+
+.card-link {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    color: inherit;
+}
+
+.card .t {
+    flex: 1;
+    padding: var(--space-12) var(--space-5) 0 var(--space-7);
+}
+
+.card h3 {
+    font: 700 calc(36 * var(--u)) var(--body);
+    letter-spacing: -0.05em;
+    margin-bottom: var(--space-4);
+}
+
+.card p {
+    font: 600 calc(28 * var(--u))/1.03 var(--body);
+    letter-spacing: -0.05em;
+    max-width: calc(330 * var(--u));
+}
+
+.card img {
+    width: calc(396 * var(--u));
+    height: 100%;
+    object-fit: cover;
+    filter: contrast(1.15) saturate(1.08);
+}
+
+.arrow {
+    position: absolute;
+    top: calc(832 * var(--u));
+    width: calc(90 * var(--u));
+    height: calc(58 * var(--u));
+    display: grid;
+    place-items: center;
+    transition: transform 0.2s;
+}
+
+.arrow svg {
+    width: 100%;
+    height: 100%;
+    stroke: var(--pink-accessible);
+    fill: none;
+    stroke-width: 5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.arrow.prev {
+    left: var(--space-7);
+}
+
+.arrow.next {
+    right: var(--space-7);
+}
+
+.arrow.prev:hover {
+    transform: translateX(-6px);
+}
+
+.arrow.next:hover {
+    transform: translateX(6px);
+}
+
+/*this section has repair links a ribbon and changing member quotes*/
+.diy {
+    height: calc((776 + 370 + 128) * var(--u));
+    overflow: hidden;
+}
+
+.diy .wrap {
+    height: 100%;
+}
+
+.diy .line {
+    position: absolute;
+    left: calc(114 * var(--u));
+    top: calc(140 * var(--u));
+    font: 500 calc(40 * var(--u))/calc(60 * var(--u)) var(--body);
+    letter-spacing: -0.05em;
+}
+
+.big {
+    position: absolute;
+    left: calc(114 * var(--u));
+    top: calc(224 * var(--u));
+    z-index: 2;
+}
+
+.big a {
+    display: block;
+    font: 600 calc(80 * var(--u))/calc(128 * var(--u)) var(--body);
+    letter-spacing: -0.05em;
+    transition:
+        color 0.2s,
+        text-shadow 0.2s,
+        transform 0.2s;
+}
+
+.big a:hover {
+    color: #000;
+    transform: translateX(12px) scale(1.05);
+}
+
+.ribbon {
+    position: absolute;
+    z-index: 3;
+    left: 50%;
+    top: 0px;
+    width: 100vw;
+    max-width: none;
+    transform: translateX(-50%);
+    pointer-events: none;
+}
+
+.quote {
+    position: absolute;
+    left: calc(236 * var(--u));
+    top: calc(776 * var(--u));
+    z-index: 2;
+    width: calc(968 * var(--u));
+    height: calc(370 * var(--u));
+    border-radius: calc(64 * var(--u));
+    background: var(--pink-accessible);
+    color: #fff;
+}
+
+.quote h3 {
+    position: absolute;
+    left: calc(134 * var(--u));
+    top: calc(105 * var(--u));
+    font: 900 calc(38 * var(--u)) var(--body);
+    letter-spacing: -0.05em;
+}
+
+.quote-copy {
+    position: absolute;
+    left: calc(134 * var(--u));
+    top: calc(172 * var(--u));
+    width: calc(700 * var(--u));
+    transition: opacity 0.25s ease;
+}
+
+.quote-copy.is-fading {
+    opacity: 0;
+}
+
+.quote-copy blockquote {
+    margin: 0;
+    font: 600 calc(27 * var(--u))/1.05 var(--body);
+    letter-spacing: -0.05em;
+}
+
+.quote-copy blockquote p {
+    margin: 0;
+}
+
+.quote-copy cite {
+    display: block;
+    margin-top: var(--space-1);
+    font: 500 calc(18 * var(--u))/1.2 var(--body);
+    font-style: normal;
+    letter-spacing: -0.05em;
+}
+
+.quote .btns {
+    position: absolute;
+    left: calc(134 * var(--u));
+    top: calc(310 * var(--u));
+    display: flex;
+    gap: var(--space-2);
+}
+
+.quote .btns button {
+    width: calc(34 * var(--u));
+    height: calc(34 * var(--u));
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    transition: background 0.2s;
+}
+
+.quote .btns button:hover {
+    background: var(--yellow);
+}
+
+.quote .btns button:hover svg {
+    stroke: var(--navy);
+}
+
+.quote .btns svg {
+    width: calc(26 * var(--u));
+    height: calc(26 * var(--u));
+    stroke: #fff;
+    fill: none;
+    stroke-width: 2.4;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/*this is the email sign up form*/
+.newsletter {
+    background: var(--yellow);
+    padding: var(--space-8);
+    text-align: center;
+    color: var(--navy);
+}
+
+.newsletter h2 {
+    font: 600 calc(48 * var(--u))/0.923 var(--head);
+    letter-spacing: -0.05em;
+    margin-bottom: var(--space-4);
+    color: #000;
+}
+
+.newsletter form {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    gap: var(--space-2);
+}
+
+.newsletter label {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-1);
+    font: 600 max(14px, calc(16 * var(--u))) var(--body);
+    color: #000;
+}
+
+.newsletter input {
+    width: calc(360 * var(--u));
+    height: calc(56 * var(--u));
+    padding: 0 var(--space-2);
+    border: 0;
+    border-radius: calc(28 * var(--u));
+    background: var(--footer);
+    color: var(--navy);
+    font: 400 max(16px, calc(18 * var(--u))) var(--body);
+    letter-spacing: -0.05em;
+}
+
+.newsletter button {
+    height: calc(56 * var(--u));
+    padding: 0 var(--space-4);
+    border-radius: calc(28 * var(--u));
+    background: #000;
+    color: #fff;
+    font: 600 max(16px, calc(18 * var(--u))) var(--body);
+    letter-spacing: -0.05em;
+    transition:
+        background 0.2s,
+        transform 0.2s;
+}
+
+.newsletter button:hover {
+    background: var(--pink-accessible);
+    transform: translateY(-2px);
+}
+
+/*this footer has the logo description links and brand picture*/
+footer {
+    background: var(--cream);
+    height: calc(1062 * var(--u));
+    overflow: hidden;
+    color: var(--pink-accessible);
+}
+
+footer .wrap {
+    height: 100%;
+}
+
+.flogo {
+    position: absolute;
+    left: calc(60 * var(--u));
+    top: calc(135 * var(--u));
+    width: calc(165 * var(--u));
+}
+
+.fabout {
+    position: absolute;
+    left: calc(58 * var(--u));
+    top: calc(278 * var(--u));
+    width: calc(640 * var(--u));
+    font-size: calc(20 * var(--u));
+    line-height: calc(32 * var(--u));
+    font-weight: 500;
+}
+
+.fcol {
+    position: absolute;
+    top: calc(198 * var(--u));
+    list-style: none;
+    font-size: calc(20 * var(--u));
+    line-height: calc(32 * var(--u));
+    font-weight: 500;
+}
+
+.fcol h4 {
+    font: 700 calc(20 * var(--u))/calc(24 * var(--u)) var(--body);
+    margin-bottom: var(--space-3);
+}
+
+.fcol a { /*this adds an underline when a link is hovered or focused*/
+    display: inline-block;
+    background: linear-gradient(currentColor, currentColor) left bottom/0 2px no-repeat;
+    transition:
+        color 0.2s,
+        background-size 0.25s ease,
+        transform 0.2s;
+}
+
+.fcol a:hover,
+.fcol a:focus-visible {
+    color: #000;
+    background-size: 100% 2px;
+    transform: translateX(4px);
+}
+
+.fcol.c1 {
+    left: calc(932 * var(--u));
+}
+
+.fcol.c2 {
+    left: calc(1155 * var(--u));
+}
+
+.brand {
+    position: absolute;
+    left: 50%;
+    right: auto;
+    top: calc(480 * var(--u));
+    width: 100vw;
+    height: calc(582 * var(--u));
+    overflow: hidden;
+    transform: translateX(-50%);
+}
+
+.brand h2 {
+    position: relative;
+    z-index: 1;
+    padding-top: var(--space-2);
+    text-align: center;
+    white-space: nowrap;
+    font: 800 calc(180 * var(--u))/0.923 var(--head);
+    letter-spacing: -0.05em;
+    color: var(--pink);
+}
+
+.pile {
+    position: absolute;
+    z-index: 2;
+    left: -12.5%;
+    top: calc(-332 * var(--u));
+    width: 125%;
+    max-width: none;
+    filter: saturate(1.3) contrast(1.12) drop-shadow(0 10px 12px rgba(0, 0, 0, 0.35));
+    transition: opacity 0.35s;
+}
+
+.pile.hover {
+    opacity: 0;
+}
+
+.brand:hover .pile.hover {
+    opacity: 1;
+}
+
+.copyright {
+    position: absolute;
+    z-index: 3;
+    left: var(--space-8);
+    right: var(--space-8);
+    bottom: var(--space-2);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-4);
+    font: 600 max(12px, calc(16 * var(--u)))/1.5 var(--body);
+    letter-spacing: -0.05em;
+    color: var(--cream);
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.8);
+}
+
+.copyright p {
+    margin: 0;
+}
+
+/*these rules stack page sections on tablets and phones*/
+@media (max-width: 960px) {
+    :root {
+        /*these spacing values stay fixed on smaller screens*/
+        --space-1: 8px;
+        --space-2: 16px;
+        --space-3: 24px;
+        --space-4: 32px;
+        --space-5: 40px;
+        --space-7: 56px;
+        --space-8: 64px;
+        --space-9: 72px;
+        --space-12: 96px;
+        --space-16: 128px;
+        /*these values adjust section space and card size for smaller screens*/
+        --section-space: clamp(48px, 9vw, 64px);
+        --gutter: clamp(20px, 5vw, 48px);
+        --card-w: min(86vw, 680px);
+        --card-gap: clamp(16px, 4vw, 40px);
+    }
+
+    /*this button opens the navigation menu on phones*/
+    .nav {
+        position: relative;
+    }
+
+    .nav .wrap {
+        position: static;
+        height: auto;
+        padding: clamp(16px, 3.5vw, 28px) var(--gutter);
+    }
+
+    .logo {
+        font-size: clamp(22px, 4vw, 29px);
+    }
+
+    .nav-toggle {
+        display: grid;
+        place-items: center;
+        width: 44px;
+        height: 44px;
+        margin-right: -8px;
+        border-radius: 50%;
+    }
+
+    .nav-toggle span,
+    .nav-toggle span::before,
+    .nav-toggle span::after {
+        display: block;
+        width: 26px;
+        height: 3px;
+        border-radius: 2px;
+        background: var(--pink-accessible);
+        transition:
+            transform 0.25s,
+            background 0.25s;
+    }
+
+    .nav-toggle span {
+        position: relative;
+    }
+
+    .nav-toggle span::before,
+    .nav-toggle span::after {
+        content: "";
+        position: absolute;
+        left: 0;
+    }
+
+    .nav-toggle span::before {
+        top: -8px;
+    }
+
+    .nav-toggle span::after {
+        top: 8px;
+    }
+
+    .nav.open .nav-toggle span {
+        background: transparent;
+    }
+
+    .nav.open .nav-toggle span::before {
+        transform: translateY(8px) rotate(45deg);
+    }
+
+    .nav.open .nav-toggle span::after {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+
+    #navMenu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 4px var(--gutter) 20px;
+        background: var(--cream);
+        box-shadow: 0 16px 24px rgba(0, 0, 0, 0.15);
+        font-size: 20px;
+    }
+
+    .nav.open #navMenu {
+        display: flex;
+    }
+
+    #navMenu>li {
+        border-bottom: 1px solid rgba(229, 51, 138, 0.2);
+    }
+
+    #navMenu>li:last-child {
+        border-bottom: 0;
+    }
+
+    #navMenu>li>a {
+        display: block;
+        padding: 14px 0;
+        border: 0;
+    }
+
+    #navMenu .dropdown {
+        position: static;
+        min-width: 0;
+        padding: 0 0 10px 16px;
+        background: none;
+        border-radius: 0;
+        box-shadow: none;
+        font-size: 17px;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+    }
+
+    #navMenu .dropdown a {
+        padding: 8px 0;
+    }
+
+    #navMenu .dropdown a:hover {
+        background: none;
+        text-decoration: underline;
+    }
+
+    /*this rearranges the hero on smaller screens*/
+    .hero {
+        height: auto;
+    }
+
+    .hero .wrap {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: clamp(16px, 4vw, 40px) var(--gutter) 0;
+    }
+
+    .hero h1,
+    .hero p,
+    .join,
+    .grandma {
+        position: relative;
+        left: auto;
+        top: auto;
+    }
+
+    .hero h1 {
+        font-size: clamp(42px, 12.6vw, 120px);
+    }
+
+    .hero p {
+        width: auto;
+        max-width: min(100%, 520px);
+        margin-top: clamp(18px, 3.5vw, 32px);
+        font-size: clamp(22px, 5.2vw, 40px);
+    }
+
+    .join {
+        margin-top: clamp(20px, 4vw, 32px);
+        width: clamp(170px, 32vw, 250px);
+        height: clamp(60px, 11vw, 90px);
+        border-radius: 999px;
+        font-size: clamp(26px, 5vw, 38px);
+    }
+
+    .grandma {
+        align-self: flex-end;
+        width: min(64vw, 480px);
+        margin-top: clamp(-210px, -22vw, -80px);
+        margin-right: calc(-1 * var(--gutter) / 2);
+    }
+
+    /*this adjusts the pink band and photo gallery for phones*/
+    .sequin {
+        /*these values set the lace height and photo overlap*/
+        --band: clamp(240px, 48vw, 420px);
+        --hang: 0px;
+        height: auto;
+        margin-top: calc(-1 * clamp(96px, 24vw, 200px));
+        padding: clamp(100px, 22vw, 190px) var(--gutter) clamp(36px, 6vw, 64px);
+    }
+
+    /*this keeps the lace above a solid pink background*/
+    .sequin::before {
+        bottom: var(--hang);
+        background:
+            url("../assets/sequin-section.png") center top/auto var(--band) repeat-x,
+            linear-gradient(var(--pink-accessible), var(--pink-accessible)) 0 calc(var(--band) * 0.6) / 100% 100% no-repeat;
+    }
+
+    /*these photos form a stack that changes on phones*/
+    .gallery {
+        /*these values set the photo size and space between pictures*/
+        --stack: clamp(190px, 44vw, 300px);
+        --fan: clamp(12px, 2.6vw, 22px);
+        position: relative;
+        top: auto;
+        left: auto;
+        right: auto;
+        display: block;
+        width: var(--stack);
+        height: var(--stack);
+        margin: clamp(12px, 3vw, 24px) auto 12px;
+    }
+
+    .gallery img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        border-radius: clamp(16px, 3vw, 24px);
+        transition: transform 0.45s cubic-bezier(0.3, 0.7, 0.2, 1);
+    }
+
+    .gallery img[data-pos="0"] {
+        z-index: 3;
+        transform: rotate(-3deg);
+    }
+
+    .gallery img[data-pos="1"] {
+        z-index: 2;
+        transform: translate(var(--fan), calc(var(--fan) * -0.4)) rotate(5deg);
+    }
+
+    .gallery img[data-pos="2"] {
+        z-index: 1;
+        transform: translate(calc(var(--fan) * -1), calc(var(--fan) * 0.3)) rotate(-9deg);
+    }
+
+    .gallery img[data-pos="out"] {
+        z-index: 4;
+        transform: translateX(80%) rotate(12deg);
+    }
+
+    /*this stacks the introduction photo and text*/
+    .intro {
+        height: auto;
+        margin-top: 0;
+        padding: var(--section-space) var(--gutter);
+    }
+
+    .intro .wrap {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: clamp(48px, 9vw, 72px);
+    }
+
+    .photo {
+        position: relative;
+        left: auto;
+        top: auto;
+        width: min(78vw, 420px);
+        height: auto;
+        aspect-ratio: 470/520;
+    }
+
+    .photo::before {
+        transform: rotate(3deg) translate(-10px, 8px);
+    }
+
+    .intro .txt {
+        position: relative;
+        left: auto;
+        top: auto;
+        width: 100%;
+        max-width: 640px;
+        padding-bottom: 0;
+        gap: clamp(14px, 2.6vw, 24px);
+        font-size: clamp(18px, 3.2vw, 26px);
+    }
+
+    .intro .txt h2 {
+        font-size: clamp(26px, 5vw, 40px);
+    }
+
+    /*this keeps the video sized for a phone*/
+    .video {
+        padding: 0 var(--gutter) var(--section-space);
+    }
+
+    .video-frame {
+        max-width: none;
+        border-radius: clamp(20px, 4vw, 40px);
+    }
+
+    /*this stacks the repair cards on small screens*/
+    .fix {
+        height: auto;
+        padding: var(--section-space) 0;
+    }
+
+    .fix .wrap {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        padding: 0 var(--gutter);
+    }
+
+    .fix h2,
+    .fix .sub,
+    .viewport {
+        position: relative;
+        top: auto;
+        left: auto;
+        right: auto;
+        grid-column: 1 / -1;
+    }
+
+    .fix h2 {
+        font-size: clamp(42px, 9vw, 80px);
+    }
+
+    .fix .sub {
+        margin-top: clamp(10px, 2vw, 18px);
+        font-size: clamp(22px, 3.8vw, 30px);
+    }
+
+    .viewport {
+        height: auto;
+        margin: clamp(8px, 2vw, 24px) calc(-1 * var(--gutter)) 0;
+    }
+
+    .track {
+        position: relative;
+        top: auto;
+        padding-block: 32px;
+    }
+
+    .card {
+        height: clamp(300px, 52vw, 400px);
+        border-radius: clamp(36px, 6vw, 56px);
+    }
+
+    .card .t {
+        padding: clamp(32px, 7vw, 64px) clamp(20px, 3.5vw, 32px) 0 clamp(24px, 4.5vw, 44px);
+    }
+
+    .card h3 {
+        font-size: clamp(22px, 4vw, 32px);
+        margin-bottom: clamp(12px, 2.5vw, 24px);
+    }
+
+    .card p {
+        font-size: clamp(17px, 3.2vw, 25px);
+        max-width: none;
+    }
+
+    .card img {
+        width: 48%;
+        flex: none;
+    }
+
+    .arrow {
+        position: relative;
+        top: auto;
+        left: auto;
+        right: auto;
+        width: clamp(56px, 9vw, 76px);
+        height: clamp(36px, 5.8vw, 49px);
+    }
+
+    .arrow.prev {
+        left: auto;
+        justify-self: start;
+    }
+
+    .arrow.next {
+        right: auto;
+        justify-self: end;
+    }
+
+    /*this adjusts the links and quote for phones*/
+    .diy {
+        height: auto;
+        padding: clamp(72px, 14vw, 120px) var(--gutter) clamp(72px, 12vw, 110px);
+    }
+
+    .diy .wrap {
+        position: static;
+    }
+
+    .diy {
+        position: relative;
+    }
+
+    .ribbon {
+        z-index: 1;
+    }
+
+    /*this keeps the links easy to read below the ribbon*/
+
+    .diy .line,
+    .big,
+    .quote,
+    .quote h3,
+    .quote-copy,
+    .quote .btns {
+        position: relative;
+        left: auto;
+        top: auto;
+    }
+
+    .diy .line {
+        font-size: clamp(19px, 4vw, 34px);
+        line-height: 1.4;
+    }
+
+    .big {
+        margin-top: clamp(8px, 2vw, 20px);
+    }
+
+    .big a {
+        font-size: clamp(34px, 9.4vw, 76px);
+        line-height: 1.45;
+        width: fit-content;
+    }
+
+    .quote {
+        width: auto;
+        max-width: 760px;
+        height: auto;
+        margin: clamp(56px, 14vw, 120px) auto 0;
+        padding: clamp(32px, 7vw, 64px) clamp(24px, 7vw, 72px);
+        border-radius: clamp(36px, 6vw, 56px);
+    }
+
+    .quote h3 {
+        font-size: clamp(24px, 4.6vw, 36px);
+    }
+
+    .quote-copy {
+        width: auto;
+        margin-top: clamp(16px, 3vw, 24px);
+        min-height: calc(4 * 1.05em + 2.4em);
+    }
+
+    .quote-copy blockquote {
+        font-size: clamp(18px, 3.6vw, 26px);
+    }
+
+    .quote-copy cite {
+        font-size: clamp(14px, 2.4vw, 18px);
+    }
+
+    .quote .btns {
+        margin-top: clamp(16px, 3vw, 24px);
+        margin-left: -6px;
+    }
+
+    .quote .btns button {
+        width: 44px;
+        height: 44px;
+    }
+
+    .quote .btns svg {
+        width: 26px;
+        height: 26px;
+    }
+
+    /*this stacks the newsletter form on phones*/
+    .newsletter {
+        padding: clamp(48px, 9vw, 64px) var(--gutter);
+    }
+
+    .newsletter h2 {
+        font-size: clamp(30px, 6.4vw, 48px);
+    }
+
+    .newsletter form {
+        flex-wrap: wrap;
+    }
+
+    .newsletter label {
+        font-size: 16px;
+    }
+
+    .newsletter input {
+        width: min(360px, 100%);
+        height: 56px;
+        border-radius: 28px;
+        font-size: 18px;
+    }
+
+    .newsletter button {
+        height: 56px;
+        border-radius: 28px;
+        font-size: 18px;
+    }
+
+    #newsletterStatus {
+        margin-top: 12px;
+    }
+
+    /*this rearranges the footer on smaller screens*/
+    footer {
+        height: auto;
+    }
+
+    footer .wrap {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) max-content max-content;
+        column-gap: clamp(32px, 6vw, 72px);
+        row-gap: 24px;
+        align-items: start;
+        padding: clamp(48px, 9vw, 96px) var(--gutter) 0;
+    }
+
+    .flogo,
+    .fabout,
+    .fcol {
+        position: relative;
+        left: auto;
+        top: auto;
+    }
+
+    .flogo {
+        grid-column: 1;
+        grid-row: 1;
+        width: clamp(110px, 18vw, 165px);
+    }
+
+    .fabout {
+        grid-column: 1;
+        grid-row: 2;
+        width: auto;
+        max-width: 480px;
+        font-size: clamp(16px, 2.4vw, 20px);
+        line-height: 1.6;
+    }
+
+    .fcol {
+        grid-row: 1 / span 2;
+        font-size: clamp(16px, 2.4vw, 20px);
+        line-height: 1.8;
+    }
+
+    .fcol.c1 {
+        left: auto;
+        grid-column: 2;
+    }
+
+    .fcol.c2 {
+        left: auto;
+        grid-column: 3;
+    }
+
+    .fcol h4 {
+        font-size: clamp(16px, 2.4vw, 20px);
+        line-height: 1.2;
+        margin-bottom: 12px;
+    }
+
+    .brand {
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+        width: auto;
+        margin-inline: calc(-1 * var(--gutter));
+        grid-column: 1 / -1;
+        height: 40.4vw;
+        min-height: 200px;
+        margin-top: clamp(40px, 10vw, 96px);
+    }
+
+    .brand h2 {
+        padding-top: 8px;
+        font-size: 12.5vw;
+    }
+
+    .pile {
+        top: -23vw;
+    }
+
+    .copyright {
+        left: var(--gutter);
+        right: var(--gutter);
+        bottom: 10px;
+        gap: 4px 16px;
+        flex-wrap: wrap;
+        font-size: clamp(12px, 1.8vw, 15px);
+    }
+}
+
+/*these rules only apply to small phones*/
+@media (max-width: 600px) {
+
+    /*this hides the photo on small phones*/
+    .photo {
+        display: none;
+    }
+
+    .grandma {
+        width: min(78vw, 380px);
+        margin-top: -24px;
+        margin-right: calc(-1 * var(--gutter));
+    }
+
+    /*this places each card image above its text*/
+    .card {
+        flex-direction: column;
+        height: clamp(400px, 118vw, 480px);
+    }
+
+    .card img {
+        order: -1;
+        width: 100%;
+        height: 52%;
+    }
+
+    .card .t {
+        padding: 24px 24px 0;
+    }
+
+    /*this moves the footer links below the introduction*/
+    footer .wrap {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .flogo,
+    .fabout {
+        grid-column: 1 / -1;
+    }
+
+    .fcol {
+        grid-row: 3;
+    }
+
+    .fcol.c1 {
+        grid-column: 1;
+    }
+
+    .fcol.c2 {
+        grid-column: 2;
+    }
+
+    .brand {
+        min-height: 240px;
+    }
+
+    .pile {
+        top: max(-23vw, -70px);
+        left: -30%;
+        width: 160%;
+    }
+
+    .copyright {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+    }
+}

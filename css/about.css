@@ -1,0 +1,332 @@
+/* About Page */
+
+.about-page {
+    background-color: #FFF4E0;
+    color: #14161F;
+    font-family: "DM Sans", Arial, sans-serif;
+}
+
+.about-main .wrap {
+    width: 90%;
+    max-width: 1120px;
+    margin: 0 auto;
+}
+
+.about-main h1,
+.about-main h2,
+.about-main h3 {
+    font-family: "Bricolage Grotesque", Arial, sans-serif;
+    line-height: 1.05;
+    margin: 0 0 20px;
+    font-weight: 800;
+}
+
+.about-main h2 {
+    font-size: 52px;
+    color: var(--pink-accessible);
+}
+
+.about-main p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 0 0 20px;
+}
+
+.about-main .about-label {
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--pink-accessible);
+    margin-bottom: 15px;
+}
+
+.about-page .nav {
+    position: relative;
+    z-index: 10;
+    color: var(--pink-accessible);
+    letter-spacing: -0.05em;
+}
+
+
+/* Hero Section */
+
+.about-hero {
+    display: flex;
+    align-items: center;
+    min-height: 70vh;
+    padding: 64px 0;
+}
+
+.about-hero .wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.about-hero-text {
+    width: 57%;
+}
+
+.about-hero h1 {
+    color: var(--pink-accessible);
+    font-size: 86px;
+    letter-spacing: -3px;
+}
+
+.about-hero-text p {
+    max-width: 450px;
+}
+
+.about-hero-photo {
+    width: 37%;
+    background-color: #F7D44C;
+    border-radius: 180px 180px 24px 24px;
+    padding: 12px;
+    box-sizing: border-box;
+}
+
+.about-hero-photo img {
+    display: block;
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 170px 170px 15px 15px;
+}
+
+
+/* Buttons */
+
+.about-button {
+    display: inline-block;
+    background-color: var(--yellow);
+    color: #14161F;
+    border: none;
+    border-radius: 30px;
+    padding: 14px 28px;
+    font-family: "DM Sans", Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.about-button:hover {
+    background-color: var(--pink-accessible);
+    color: #FFF4E0;
+}
+
+.about-faq {
+    background-color: var(--yellow);
+    padding: 60px 0;
+}
+
+.about-faq .wrap {
+    text-align: center;
+}
+
+/* Our Story */
+
+.about-story {
+    background-color: var(--pink-accessible);
+    padding: 65px 0;
+}
+
+.about-story .wrap {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.about-story img {
+    width: 42%;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 24px;
+}
+
+.about-story-text {
+    flex: 1;
+    color: #FFF4E0;
+}
+
+.about-story h2,
+.about-story .about-label {
+    color: #FFF4E0;
+}
+
+
+/* What We Believe */
+
+.about-belief {
+    background-color: #F7D44C;
+    padding: 70px 0;
+}
+
+.about-belief .wrap {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.about-belief .wrap>div {
+    width: 50%;
+}
+
+.about-belief .wrap>p {
+    flex: 1;
+    margin: 0;
+}
+
+.about-belief h2,
+.about-belief .about-label {
+    color: #14161F;
+}
+
+
+/* What We Do */
+
+.about-services {
+    text-align: center;
+    padding: 75px 0;
+}
+
+.about-container {
+    display: flex;
+    gap: 24px;
+    margin: 35px 0;
+    text-align: left;
+}
+
+.about-card {
+    flex: 1;
+    min-width: 0;
+}
+
+.about-card img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 22px;
+}
+
+.about-card a {
+    text-decoration: none;
+    color: var(--pink-accessible);
+}
+
+.about-card h3 {
+    font-size: 30px;
+    margin: 16px 0 8px;
+}
+
+.about-card a:hover {
+    text-decoration: underline;
+}
+
+
+/* FAQ */
+
+#moreText {
+    max-width: 620px;
+    margin: 20px auto 0;
+    color: #14161F;
+}
+
+.about-main .hidden {
+    display: none;
+}
+
+
+/* Tablet Layout */
+
+@media (max-width: 850px) {
+
+    .about-hero h1 {
+        font-size: 60px;
+    }
+
+    .about-main h2 {
+        font-size: 40px;
+    }
+
+}
+
+
+/* Mobile Layout */
+
+@media (max-width: 768px) {
+
+    .about-hero .wrap,
+    .about-story .wrap,
+    .about-belief .wrap,
+    .about-container {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .about-hero-text,
+    .about-hero-photo,
+    .about-story img,
+    .about-belief .wrap>div,
+    .about-card {
+        width: 100%;
+    }
+
+    .about-hero h1 {
+        font-size: 56px;
+        letter-spacing: -1px;
+    }
+
+    .about-hero-photo {
+        max-width: 390px;
+    }
+
+    .about-hero-photo img,
+    .about-story img {
+        height: 300px;
+    }
+
+    .about-hero,
+    .about-story,
+    .about-belief,
+    .about-services {
+        padding: 45px 0;
+    }
+
+    .about-hero {
+        display: block;
+        min-height: 0;
+    }
+
+    /* Mobile Navigation */
+
+    .about-page .nav .wrap {
+        flex-wrap: wrap;
+    }
+
+    .about-page .nav-toggle {
+        display: block;
+    }
+
+    .about-page .nav #navMenu {
+        display: none;
+    }
+
+    .about-page .nav #navMenu.open {
+        display: flex;
+        flex-direction: column;
+        position: static;
+        width: 100%;
+        align-items: flex-start;
+    }
+
+    .about-page .nav #navMenu.open .dropdown {
+        display: block;
+        position: static;
+        visibility: visible;
+        opacity: 1;
+    }
+
+}

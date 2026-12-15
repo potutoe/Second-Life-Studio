@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- basic page settings and links to fonts and styles -->
+    <meta charset="utf-8" />
+    <title>Second Life Studio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;600;700;900&display=swap"
+      rel="stylesheet"    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/account.css" />
+  </head>
+  
+  <body>
+    <!-- top navigation with page links and account button -->
+    <header class="nav">
+      <div class="wrap">
+        <a class="logo" href="index.html#home">Second Life Studio</a>
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="navMenu"
+        >
+          <span></span>
+        </button>
+        <ul id="navMenu">
+          <li><a href="index.html#home">Home</a></li>
+          <li><a href="html/about.html">About</a></li>
+          <li class="nav-dropdown">
+            <button class="services-toggle" type="button">Services</button>
+            <ul class="dropdown">
+              <li><a href="html/repair.html">Repair Services</a></li>
+              <li><a href="html/workshop.html">Workshops</a></li>
+            </ul>
+          </li>
+          <li><a href="html/services.html">Guides</a></li>
+          <li><a href="html/gallery.html">Gallery</a></li>
+          <li><a href="html/contact.html">Contact Us</a></li>
+          <li class="account-item">
+            <!-- account button made with help of copilot -->
+            <button class="account-trigger" id="accountTrigger" type="button" aria-label="Open account sign up or login">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M3.5 21c0-4.1 3.8-7 8.5-7s8.5 2.9 8.5 7v1h-17z"></path></svg>
+              <span class="account-label">Account</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </header>
+
+    <main>
+      <!-- big welcome section with title, message, and main image -->
+      <section class="hero" id="home">
+        <div class="wrap">
+          <h1>Old Clothes<br />New Stories</h1>
+          <p>
+            Not everything needs replacing. Some things just need reimagining.
+          </p>
+          <a class="join" href="#accountDialog" data-open-account>JOIN US</a>
+          <img
+            class="grandma"
+            src="assets/colorful-grandma.png"
+            alt="Stylish grandmother in a pastel satin jacket"
+          />
+        </div>
+      </section>
+
+      <!-- decorated band with gallery pictures -->
+      <section class="sequin" id="gallery">
+        <div class="wrap">
+          <div class="gallery">
+            <img
+              src="assets/gallery2-embroider.jpg"
+              alt="Beaded flower on a suede jacket"
+            />
+            <img
+              src="assets/gallery1-tiedie.jpg"
+              alt="Tie-dyed fabric drying outdoors"
+            />
+            <img
+              src="assets/gallery4-ripfix.jpg"
+              alt="Embroidery hoop on a grey t-shirt"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- short story about fixing clothes and learning sewing -->
+      <section class="intro" id="about">
+        <div class="wrap">
+          <div class="photo">
+            <img
+              src="assets/gallery3-embroider.jpg"
+              alt="Hands stitching a yellow garment"
+              loading="lazy"
+            />
+          </div>
+          <div class="txt">
+            <p class="lead">We know what you’re thinking…</p>
+            <h2>"Can I fix this?"</h2>
+            <p>The answer is YES!</p>
+            <p>
+              From missing buttons to questionable holes and jeans that have
+              seen better days, we’re here to help you get to know your sewing
+              kit. Learn the basics, try something new, and give your clothes
+              another go.
+            </p>
+            <p>
+              And if DIY isn’t your thing? We’ve got workshops and repair
+              services too.
+            </p>
+            <p>
+              Turns out, you don’t need a new wardrobe. You need a few new
+              skills.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- embedded youtube video in a centered box, help from claude -->
+      <section class="video" id="video" aria-label="Featured video">
+        <div class="wrap">
+          <div class="video-frame">
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/EljYqhS1aAE"
+              title="YouTube video: $50 Fashion Experiment"
+              loading="lazy"
+              allow="
+                accelerometer;
+                autoplay;
+                clipboard-write;
+                encrypted-media;
+                gyroscope;
+                picture-in-picture;
+                web-share;
+              "
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </section>
+
+      <!-- picture cards that can move from left to right -->
+      <section class="fix" id="guides">
+        <div class="wrap">
+          <h2>Find Your Fix</h2>
+          <p class="sub">We’ll show you where to start.</p>
+          <div class="viewport">
+            <div class="track" id="track" style="--i: 1">
+              <article class="card">
+                <a class="card-link" href="html/services.html#repair">
+                  <div class="t">
+                    <h3>Rips &amp; Tears</h3>
+                    <p>Holes happen. Here’s how to patch them up.</p>
+                  </div>
+                  <img
+                    src="assets/fin-your-fix-clothing-issue.jpg"
+                    alt="Ripped denim"
+                  />
+                </a>
+              </article>
+              <article class="card">
+                <a class="card-link" href="html/services.html#repair">
+                  <div class="t">
+                    <h3>Stain Incident</h3>
+                    <p>
+                      That accidental splash might not be the end of your
+                      favourite clothes.
+                    </p>
+                  </div>
+                  <img
+                    src="assets/find-your-fix-bleach-incident.jpg"
+                    alt="Bleach-spotted pink knit"
+                  />
+                </a>
+              </article>
+              <article class="card">
+                <a class="card-link" href="html/services.html#repair">
+                  <div class="t">
+                    <h3>Loose Button</h3>
+                    <p>
+                      Hanging by a thread? Let’s get that button where it belongs.
+                    </p>
+                  </div>
+                  <img
+                    src="assets/find-your-fix-loose-button.jpg"
+                    alt="Shirt button hanging by a thread"
+                  />
+                </a>
+              </article>
+            </div>
+          </div>
+          <button class="arrow prev" id="prev" aria-label="Previous">
+            <svg viewBox="0 0 90 58"><path d="M84 29H8M30 6L8 29l22 23" /></svg> <!-- buttons made from playing around with previous code from copilot -->
+          </button>
+          <button class="arrow next" id="next" aria-label="Next">
+            <svg viewBox="0 0 90 58">
+              <path d="M6 29h76M60 6l22 23-22 23" />
+            </svg>
+          </button>
+        </div>
+      </section>
+
+      <!-- workshop and repair links plus member quotes -->
+      <section class="diy" id="services">
+        <div class="wrap">
+          <img class="ribbon" src="assets/ribbon-detail.png" alt="" />
+          <p class="line">DIY not your thing? We’ve got options!</p>
+          <div class="big" id="workshops">
+            <a href="html/workshop.html">WORKSHOPS</a>
+            <a id="repairs" href="html/repair.html">REPAIR SERVICES</a>
+          </div>
+          <div class="quote">
+            <h3>What our members say</h3>
+            <div class="quote-copy" id="quoteCopy">
+              <blockquote>
+                <p id="quoteText">
+                  "I've already used all the guides. My wardrobe is looking
+                  better and my sewing confidence is slowly catching up."
+                </p>
+              </blockquote>
+              <cite id="quoteAttribution"></cite>
+            </div>
+            <div class="btns"> <!-- buttons for moving through quotes, playing around with previous code from copilot -->
+              <button id="qPrev" aria-label="Previous testimonial">
+                <svg viewBox="0 0 26 26">
+                  <path d="M22 13H4M11 5l-7 8 7 8" />
+                </svg>
+              </button>
+              <button id="qNext" aria-label="Next testimonial">
+                <svg viewBox="0 0 26 26">
+                  <path d="M4 13h18M15 5l7 8-7 8" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- newsletter form for collecting an email address -->
+      <section
+        class="newsletter"
+        id="newsletter"
+        aria-labelledby="newsletter-title"
+      >
+        <div class="wrap">
+          <h2 id="newsletter-title">Sign up to our newsletter</h2>
+          <form id="newsletterForm">
+            <label for="newsletterEmail"
+              >Email address
+              <input id="newsletterEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" required/>
+            </label>
+            <button type="submit">Sign up</button>
+          </form>
+          <p id="newsletterStatus" role="status" aria-live="polite"></p>
+        </div>
+      </section>
+    </main>
+
+    <!-- footer with logo, links, brand name, and copyright -->
+    <footer id="contact">
+      <div class="wrap">
+        <img
+          class="flogo"
+          src="assets/logo-footer.png"
+          alt="Second Life Studio logo"
+        />
+        <p class="fabout">
+          Get more out of the clothes you already own. Learn a skill, fix a
+          favorite, or give something old a new look. Join Us!
+        </p>
+        <ul class="fcol c1">
+          <li><h4>THE STUDIO</h4></li>
+          <li><a href="index.html#home">Home</a></li>
+          <li><a href="html/about.html">About Us</a></li>
+          <li><a href="html/gallery.html">Our Work</a></li>
+          <li><a href="html/contact.html">Contact</a></li>
+        </ul>
+        <ul class="fcol c2">
+          <li><h4>EXPLORE</h4></li>
+          <li><a href="html/services.html#repair">DIY Guides</a></li>
+          <li><a href="html/workshop.html">Workshops &amp; Events</a></li>
+          <li><a href="html/repair.html">Repair Services</a></li>
+        </ul>
+        <div class="brand">
+          <h2>Second Life Studio</h2>
+          <img class="pile" src="assets/original-footer.png" alt="" />
+          <img class="pile hover" src="assets/footer-upon-hover.png" alt="" />
+          <div class="copyright">
+            <p>&copy; 2026 Group Four &amp; Co. All rights reserved.</p>
+            <p>Made with &hearts; for Second Life Studio</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- js -->
+    <script src="js/navigation.js"></script>
+    <script src="js/account.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

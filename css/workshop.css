@@ -1,0 +1,406 @@
+/* --- BRAND VARIABLES --- */
+:root {
+   --ink-black: #14161F;
+   --ivory-mist: #FFF4E0;
+   --barbie-pink: var(--pink-accessible);
+   --mustard: #F7D44C;
+   --font-main: 'Bricolage Grotesque', sans-serif;
+}
+
+
+body {
+   font-family: var(--font-main);
+   background-color: var(--ivory-mist);
+   color: var(--ink-black);
+   line-height: 1.6;
+}
+
+.nav,
+footer {
+   font-family: var(--body);
+   letter-spacing: -0.05em;
+}
+
+.nav {
+   position: relative;
+   z-index: 10;
+   color: var(--pink-accessible);
+}
+
+
+h1, h2, h3 {
+   font-weight: 800;
+   line-height: 1.1;
+}
+
+
+p {
+   font-size: 1.1rem;
+   margin-bottom: 1.5rem;
+}
+
+
+.text-center {
+   text-align: center;
+}
+
+
+/* --- WORKSHOP HERO --- */
+.workshop-hero {
+   display: grid;
+   grid-template-columns: 1fr 1fr;
+   gap: 3rem;
+   padding: 5rem 5%;
+   align-items: center;
+   min-height: 75vh;
+}
+
+
+.hero-title {
+   font-size: 5rem;
+   color: var(--barbie-pink);
+   text-transform: uppercase;
+   margin-bottom: 1rem;
+}
+
+
+.hero-tagline {
+   font-size: 1.3rem;
+   max-width: 450px;
+   margin-bottom: 3rem;
+}
+
+
+/* Primary Button (Mustard) */
+.btn-primary {
+   display: inline-block;
+   background-color: var(--mustard);
+   color: var(--ink-black);
+   text-decoration: none;
+   padding: 1rem 3rem;
+   border-radius: 50px;
+   font-weight: 800;
+   font-size: 1.2rem;
+   text-transform: uppercase;
+   border: 2px solid var(--ink-black);
+   transition: transform 0.2s, box-shadow 0.2s;
+   cursor: pointer;
+}
+
+
+.btn-primary:hover {
+   transform: translateY(-3px);
+   box-shadow: 0 4px 0 var(--ink-black);
+}
+
+
+.hero-visual {
+   width: 100%;
+   height: 500px;
+   border-radius: 20px;
+   overflow: hidden;
+   border: 2px solid var(--ink-black);
+}
+
+
+.hero-visual img {
+   width: 100%;
+   height: 100%;
+   object-fit: cover;
+}
+
+
+/* --- WORKSHOP DETAILS --- */
+.workshop-details {
+   background-color: #fff;
+   padding: 5rem 5%;
+   border-top: 2px solid var(--ink-black);
+}
+
+
+.details-container {
+   max-width: 1000px;
+   margin: 0 auto;
+   display: grid;
+   grid-template-columns: 1.2fr 0.8fr;
+   gap: 4rem;
+}
+
+
+.section-heading {
+   font-size: 3rem;
+   color: var(--barbie-pink);
+   margin-bottom: 2rem;
+}
+
+
+.lead-text {
+   font-size: 1.3rem;
+}
+
+
+/* "What You'll Learn" Box */
+.learn-box {
+   background-color: var(--ivory-mist);
+   padding: 2rem;
+   border-left: 8px solid var(--mustard);
+   margin-top: 2rem;
+}
+
+
+.learn-box h3 {
+   font-size: 1.5rem;
+   margin-bottom: 1rem;
+}
+
+
+.learn-list {
+   list-style: none;
+}
+
+
+.learn-list li {
+   font-size: 1.1rem;
+   margin-bottom: 0.8rem;
+   padding-left: 1.5rem;
+   position: relative;
+}
+
+
+.learn-list li::before {
+   content: "•";
+   color: var(--barbie-pink);
+   font-weight: bold;
+   font-size: 1.5rem;
+   position: absolute;
+   left: 0;
+   top: -5px;
+}
+
+
+/* Session Info Card (Pink) */
+.details-card {
+   background-color: var(--pink-accessible);
+   color: white;
+   padding: 3rem;
+   border-radius: 20px;
+   height: fit-content;
+}
+
+
+.details-card h3 {
+   font-size: 2rem;
+   margin-bottom: 1rem;
+}
+
+
+.card-desc {
+   color: white;
+   opacity: 0.9;
+   font-size: 1rem;
+}
+
+
+.session-info {
+   margin: 2rem 0;
+   padding-top: 1.5rem;
+   border-top: 1px solid rgba(255,255,255,0.3);
+}
+
+
+.session-info p {
+   font-size: 1rem;
+   margin-bottom: 0.5rem;
+}
+
+
+/* Secondary Button (White) */
+.btn-secondary {
+   display: inline-block;
+   background-color: white;
+   color: var(--pink-accessible);
+   text-decoration: none;
+   padding: 0.8rem 2rem;
+   border-radius: 50px;
+   font-weight: 800;
+   font-size: 1rem;
+   text-transform: uppercase;
+   border: 2px solid white;
+   transition: background-color 0.2s;
+}
+
+
+.btn-secondary:hover {
+   background-color: var(--ivory-mist);
+}
+
+
+/* --- WHAT'S INCLUDED SECTION --- */
+.included-section {
+   padding: 5rem 5%;
+   background-color: var(--ivory-mist);
+   border-top: 2px solid var(--ink-black);
+}
+
+
+.included-container {
+   max-width: 1000px;
+   margin: 0 auto;
+}
+
+
+.included-sub {
+   margin-bottom: 4rem;
+   opacity: 0.8;
+}
+
+
+.included-grid {
+   display: grid;
+   grid-template-columns: repeat(2, 1fr);
+   gap: 2rem;
+}
+
+
+.included-item {
+   background-color: #fff;
+   padding: 2rem;
+   border-radius: 20px;
+   border: 2px solid var(--ink-black);
+}
+
+
+.icon {
+   font-size: 2.5rem;
+   margin-bottom: 1rem;
+}
+
+
+.included-item h3 {
+   color: var(--barbie-pink);
+   font-size: 1.5rem;
+   margin-bottom: 0.5rem;
+}
+
+
+.included-item p {
+   font-size: 1rem;
+   margin-bottom: 0;
+}
+
+
+/* --- REGISTRATION SECTION --- */
+.registration-section {
+   background-color: #fff;
+   padding: 5rem 5%;
+   border-top: 2px solid var(--ink-black);
+}
+
+
+.registration-container {
+   max-width: 1000px;
+   margin: 0 auto;
+   display: grid;
+   grid-template-columns: 1fr 1fr;
+   gap: 4rem;
+   align-items: start;
+}
+
+
+.reg-note {
+   font-size: 0.95rem;
+   font-weight: 700;
+   color: var(--pink-accessible);
+}
+
+.registration-status {
+   margin: 1rem 0 0;
+   font-size: 1rem;
+   font-weight: 700;
+}
+
+
+/* Form Styling */
+.reg-form {
+   background-color: var(--ivory-mist);
+   padding: 2.5rem;
+   border-radius: 20px;
+   border: 2px solid var(--ink-black);
+}
+
+
+.form-group {
+   margin-bottom: 1.5rem;
+}
+
+
+.form-group label {
+   display: block;
+   font-weight: 700;
+   margin-bottom: 0.5rem;
+   font-size: 0.95rem;
+}
+
+
+.form-group input,
+.form-group select {
+   width: 100%;
+   padding: 0.8rem 1rem;
+   border: 2px solid var(--ink-black);
+   border-radius: 10px;
+   font-family: var(--font-main);
+   font-size: 1rem;
+   background-color: #fff;
+   color: var(--ink-black);
+}
+
+
+.form-group input:focus,
+.form-group select:focus {
+   outline: none;
+   border-color: var(--barbie-pink);
+   box-shadow: 0 0 0 3px rgba(207, 42, 110, 0.2);
+}
+
+
+.btn-full {
+   width: 100%;
+   margin-top: 1rem;
+   text-align: center;
+}
+
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+   .workshop-hero {
+       grid-template-columns: 1fr;
+       text-align: center;
+       padding-top: 3rem;
+   }
+
+
+   .hero-title {
+       font-size: 3.5rem;
+   }
+
+
+   .hero-tagline {
+       margin: 0 auto 2rem auto;
+   }
+
+
+   .hero-visual {
+       height: 300px;
+       order: -1;
+   }
+
+
+   .details-container,
+   .registration-container {
+       grid-template-columns: 1fr;
+   }
+  
+   .included-grid {
+       grid-template-columns: 1fr;
+   }
+}

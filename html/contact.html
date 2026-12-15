@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- basic page settings and links to fonts and styles -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Second Life Studio</title>
+    <link rel="stylesheet" href="../css/contact.css">
+    <link rel="stylesheet" href="../css/account.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="top"></div>
+ <!-- top navigation bar with page links and account button -->
+ <header class="nav">
+      <div class="wrap">
+        <a class="logo" href="../index.html#home">Second Life Studio</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+          <span></span>
+        </button>
+        <ul id="navMenu">
+          <li><a href="../index.html#home">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li class="nav-dropdown">
+            <button class="services-toggle" type="button">Services</button>
+            <ul class="dropdown">
+              <li><a href="repair.html">Repair Services</a></li>
+              <li><a href="workshop.html">Workshops</a></li>
+            </ul>
+          </li>
+          <li><a href="services.html">Guides</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li class="account-item">
+            <button class="account-trigger" id="accountTrigger" type="button" aria-label="Open account sign up or login">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M3.5 21c0-4.1 3.8-7 8.5-7s8.5 2.9 8.5 7v1h-17z"></path></svg>
+              <span class="account-label">Account</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </header>
+
+<!-- hero section with title, short message and a sticker -->
+<div id="hero"> 
+  <h1>Reach Out To Us!</h1>
+  <p>Have a torn seam, a loose button or a big idea? Tell us about it and we'll find the right fix.</p>
+  <span class="sticker">Say hi!</span>
+</div>
+
+<!-- stickers with the informations of studio -->
+<div id="stickers">
+  <div class="note n1"><strong>Visit</strong> 123 Second Street, Toronto, ON</div>
+  <div class="note n2"><strong>Email</strong> <a href="mailto:hello@secondlifestudio.com">hello@secondlifestudio.com</a></div>
+  <div class="note n3"><strong>Hours</strong> Tue - Fri 10 - 6, Sat 11 - 4</div>
+</div>
+
+<!-- decorated band with a short message, photo, and the contact form -->
+<div id="scallop-up"></div>
+<div id="contact-band">
+  <div class="band-left">
+    <h2>Drop us<br />a line</h2>
+    <p>We reply within two working days, usually faster.</p>
+    <img class="photo" src="../assets/tea-cup.jpg" width="800" height="600" alt="One of the project in workshop" />
+  </div>
+
+  <!-- contact form with name, email, topic, and message -->
+  <form id="contact-form" action="#" method="get">
+    <p>
+      <label for="c-name">Your name</label>
+      <input type="text" id="c-name" name="name" maxlength="40" />
+      <span class="msg" id="c-name-msg"></span>
+    </p>
+    <p>
+      <label for="c-email">Your email</label>
+      <input type="text" id="c-email" name="email" maxlength="80" />
+      <span class="msg" id="c-email-msg"></span>
+    </p>
+    <p>
+      <label for="c-topic">What is this about?</label>
+      <select id="c-topic" name="topic">
+        <option value="">Choose one...</option>
+        <option value="repair">Book a repair</option>
+        <option value="workshop">Join a workshop</option>
+        <option value="other">Other</option>
+      </select>
+      <span class="msg" id="c-topic-msg"></span>
+    </p>
+    <p>
+      <label for="c-message">Your message</label>
+      <textarea id="c-message" name="message" rows="6" cols="40"></textarea>
+      <span class="msg" id="c-message-msg"></span>
+      <span class="count" id="c-count">0 / 500</span>
+    </p>
+    <p><button type="submit" class="btn">Send</button></p>
+    <p class="msg" id="c-form-msg"></p>
+  </form>
+</div>
+<div id="scallop"></div>
+
+<!-- common questions about the studio, each answer opens on click -->
+<div id="faq">
+  <h2>Frequently Asked Questions</h2>
+  <div class="faq-item">
+    <h3><button type="button" class="faq-q">How long does a repair take?</button></h3>
+    <p class="faq-a">Most small repairs are ready within a week. Bigger projects like re-embroidering a jacket can take two to three weeks.</p>
+  </div>
+  <div class="faq-item">
+    <h3><button type="button" class="faq-q">Do I need to book an appointment for workshop?</button></h3>
+    <p class="faq-a">Yes, spaces are limited so please send us a message first and we will save you a seat.</p>
+  </div>
+  <div class="faq-item">
+    <h3><button type="button" class="faq-q">Can you fix any kind of clothing?</button></h3>
+    <p class="faq-a">We work with most fabrics. Send us a photo of your piece and we will tell you honestly what is possible.</p>
+  </div>
+    <div class="faq-item">
+    <h3><button type="button" class="faq-q">Are the workshops free?</button></h3>
+    <p class="faq-a">Some of our workshops are free, while others might have a small fee to cover materials. The price is listed with each workshop, and you can message us if you are not sure.</p>
+  </div>
+   <div class="faq-item">
+    <h3><button type="button" class="faq-q">How much does a repair cost?</button></h3>
+    <p class="faq-a">It depends on the piece and the work involved. Send us a photo and a short description, and we will give you a quote before we start, so there are no surprises.</p>
+  </div>
+
+</div>
+<!-- footer with logo, links, brand name, and copyright -->
+<footer id="site-footer">
+      <div class="wrap">
+        <img class="flogo" src="../assets/logo-footer.png" alt="Second Life Studio logo" />
+        <p class="fabout">
+          Get more out of the clothes you already own. Learn a skill, fix a
+          favorite, or give something old a new look. Join Us!
+        </p>
+        <ul class="fcol c1">
+          <li><h4>THE STUDIO</h4></li>
+          <li><a href="../index.html#home">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="gallery.html">Our Work</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <ul class="fcol c2">
+          <li><h4>EXPLORE</h4></li>
+          <li><a href="services.html#repair">DIY Guides</a></li>
+          <li><a href="workshop.html">Workshops &amp; Events</a></li>
+          <li><a href="repair.html">Repair Services</a></li>
+        </ul>
+        <div class="brand">
+          <h2>Second Life Studio</h2>
+          <img class="pile" src="../assets/original-footer.png" alt="" />
+          <img class="pile hover" src="../assets/footer-upon-hover.png" alt="" />
+          <div class="copyright">
+            <p>&copy; 2026 Group Four &amp; Co. All rights reserved.</p>
+            <p>Made with &hearts; for Second Life Studio</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+<!-- javascript -->
+<script src="../js/navigation.js"></script>
+<script src="../js/account.js"></script>
+<script src="../js/contact.js"></script>
+
+    
+</body>
+</html>

@@ -1,0 +1,113 @@
+Code:
+
+mdn web docs - html dialog element
+https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dialog
+
+mdn web docs - css flexbox
+https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Flexbox
+
+mdn web docs - css grid
+https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout
+
+mdn web docs - media queries
+https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries/Using_media_queries
+
+mdn web docs - matchmedia
+https://developer.mozilla.org/en-US/docs/Web/API/Window/matchMedia
+
+mdn web docs - prefers-reduced-motion
+https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion
+
+mdn web docs - form validation
+https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Form_validation
+
+w3schools - css transitions
+https://www.w3schools.com/css/css3_transitions.asp
+
+w3schools - javascript setinterval
+https://www.w3schools.com/jsref/met_win_setinterval.asp
+
+youtube - kevin powell, learn flexbox the easy way
+https://www.youtube.com/watch?v=u044iM9xsWU
+
+youtube - kevin powell, create a responsive navigation with no javascript
+https://www.youtube.com/watch?v=HbBMp6yUXO0
+
+youtube - bro code, html and css full course
+https://www.youtube.com/watch?v=HGTJBPNC-Gw
+
+youtube - traversy media, html css javascript modal tutorial
+https://www.youtube.com/watch?v=6ophW7Ask_0
+
+mdn web docs - using html dialog
+https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dialog
+
+mdn web docs - html form elements
+https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms
+
+mdn web docs - report validity
+https://developer.mozilla.org/en-US/docs/Web/API/HTMLFormElement/reportValidity
+
+mdn web docs - aria dialog role
+https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Roles/dialog_role
+
+mdn web docs - classlist
+https://developer.mozilla.org/en-US/docs/Web/API/Element/classList
+
+mdn web docs - dom event listeners
+https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener
+
+mdn web docs - keyboard events
+https://developer.mozilla.org/en-US/docs/Web/API/Keyboard_event_key
+
+mdn web docs - creating elements
+https://developer.mozilla.org/en-US/docs/Web/API/Document/createElement
+
+mdn web docs - window scrollto
+https://developer.mozilla.org/en-US/docs/Web/API/Window/scrollTo
+
+w3schools - javascript scroll
+https://www.w3schools.com/howto/howto_js_scroll_to_top.asp
+
+youtube - traversy media, javascript event listeners
+https://www.youtube.com/watch?v=XF1_MlZ5l6M
+
+youtube - official embed a video or playlist
+https://support.google.com/youtube/answer/171780
+
+mdn web docs - iframe element
+https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe
+
+claude - mostly to check errors with the code and aria check for accessability
+https://claude.ai/
+
+GitHub copilot - to check something if it wasn't working
+https://github.com/features/copilot
+
+
+
+Images:
+
+homepgage - ai enhancer was used to make my grandma illustration more dimension
+https://www.canva.com
+
+unsplash - photos used in gallery, workshop, and contact page
+https://unsplash.com/
+
+chatgpt - photos used in gallery (sweaters and bag), and service page
+https://chatgpt.com/
+
+patch on jeans - about page
+https://www.pexels.com/zh-cn/photo/6069824/
+
+two people sewing cloth - about page
+https://www.pexels.com/photo/elderly-care-woman-assisting-senior-with-sewing-29372729/
+
+tie-dyed cloth - about page
+https://www.pexels.com/zh-cn/photo/6851125/
+
+stitching - about page
+https://www.pexels.com/photo/close-up-on-mans-hands-sewing-t-shirt-9985943/
+
+fixing cloth - about page
+https://www.pexels.com/zh-cn/photo/36356530/
