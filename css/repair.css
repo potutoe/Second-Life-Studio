@@ -189,6 +189,7 @@ button {
     z-index: 20;
     display: flex;
     align-items: center;
+    justify-content: center;
     gap: 8px;
     padding: 12px 18px;
     border-radius: 999px;
@@ -545,7 +546,7 @@ footer .wrap {
 .rs-btns svg {
     width: 26px;
     height: 26px;
-    stroke: #fff;
+    stroke: var(--cream);
     fill: none;
     stroke-width: 2.4;
     stroke-linecap: round;

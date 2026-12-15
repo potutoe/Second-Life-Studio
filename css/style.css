@@ -634,7 +634,7 @@ button {
 .quote .btns svg {
     width: calc(26 * var(--u));
     height: calc(26 * var(--u));
-    stroke: #fff;
+    stroke: var(--cream);
     fill: none;
     stroke-width: 2.4;
     stroke-linecap: round;
